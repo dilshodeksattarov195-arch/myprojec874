@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "routerualidate",
+        "uuid": 5583112,
+        "checksum": "hwn1tj"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": false,
+        "mode": "debug"
+    }
+}
